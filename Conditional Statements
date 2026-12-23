@@ -1,1 +1,34 @@
+#If 
+age = 20
+if age >= 18:
+    print("Eligible to vote")
+    
 
+#If else 
+num = 16
+if(num%2==0):
+  print("even")
+else:
+  print("odd")
+print(num%2)  
+
+
+#If Elif Else
+num =int(input())
+if(num>0):
+  print("positive")
+elif(num<0):
+  print("negative")
+else:
+  print("zero")
+
+#Nested If 
+age = 22
+citizen = True
+if age >= 18:
+    if citizen:
+        print("Eligible to vote")
+    else:
+        print("Not a citizen")
+else:
+    print("Underage")
